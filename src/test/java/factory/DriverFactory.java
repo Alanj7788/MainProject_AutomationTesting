@@ -1,58 +1,53 @@
 package factory;
 
 import org.openqa.selenium.WebDriver;
-
 import org.openqa.selenium.chrome.ChromeDriver;
-
 import org.openqa.selenium.edge.EdgeDriver;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class DriverFactory {
 
-	private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
+    private static final Logger logger = LogManager.getLogger(DriverFactory.class);
+    private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
-	public static WebDriver initializeDriver(String browser) {
+    public static WebDriver initializeDriver(String browser) {
 
-		if (browser.equalsIgnoreCase("chrome")) {
+        logger.info("Initializing browser: " + browser);
 
-			WebDriverManager.chromedriver().setup();
+        if (browser.equalsIgnoreCase("chrome")) {
+            WebDriverManager.chromedriver().setup();
+            driver.set(new ChromeDriver());
+            logger.info("Chrome browser launched successfully");
 
-			driver.set(new ChromeDriver());
+        } else if (browser.equalsIgnoreCase("edge")) {
+            System.setProperty("webdriver.edge.driver",
+                    "C:\\Users\\2403622\\Downloads\\edgedriver_win64\\msedgedriver.exe");
+            driver.set(new EdgeDriver());
+            logger.info("Edge browser launched successfully");
 
-		} else if (browser.equalsIgnoreCase("edge")) {
+        } else {
+            logger.error("Unsupported browser: " + browser);
+            throw new RuntimeException("Unsupported browser: " + browser);
+        }
 
-			System.setProperty("webdriver.edge.driver",
-					"C:\\Users\\2403622\\Downloads\\edgedriver_win64\\msedgedriver.exe");
+        return getDriver();
+    }
 
-//	        	WebDriverManager.edgedriver().setup();
+    public static WebDriver getDriver() {
+        return driver.get();
+    }
 
-			driver.set(new EdgeDriver());
-
-		} else {
-
-			throw new RuntimeException("Unsupported browser: " + browser);
-
-		}
-
-		return getDriver();
-
-	}
-
-	public static WebDriver getDriver() {
-
-		return driver.get();
-
-	}
-
-	public static void quitDriver() {
-
-		if (getDriver() != null) {
-
-			getDriver().quit();
-
-		}
-
-	}
-
+    public static void quitDriver() {
+        if (getDriver() != null) {
+            logger.info("Quitting browser session");
+            getDriver().quit();
+            driver.remove();
+        } else {
+            logger.warn("Attempted to quit driver, but it was null");
+        }
+    }
 }

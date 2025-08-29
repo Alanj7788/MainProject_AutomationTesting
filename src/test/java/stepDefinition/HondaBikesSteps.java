@@ -4,50 +4,62 @@ import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObject.HondaBikesPage;
-
+import pageObject.HomePage;
 import java.time.Duration;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-import factory.DriverFactory;;
+import factory.DriverFactory;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 public class HondaBikesSteps {
+
+    private static final Logger logger = LogManager.getLogger(HondaBikesSteps.class);
+
     WebDriver driver;
     WebDriverWait wait;
     private HondaBikesPage hondaBikesPage;
+    HomePage h = new HomePage();
 
-    @Given("open zigwheels site")
+    @Given("verify it is home page")
     public void openSite() {
-        driver = DriverFactory.getDriver(); 
-        driver.manage().window().maximize();
-        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        driver.get("https://www.zigwheels.com/");
-
-        hondaBikesPage = new HondaBikesPage(); // ✅ Now safe to instantiate
+        logger.info("Verifying home page");
+        h.checkHomePage();
+        logger.info("Verified Home Page Successfully");
+        hondaBikesPage = new HondaBikesPage(); 
+        
     }
 
     @When("I click on the \"New Bikes\" section")
     public void clickNewBikes() {
+        logger.info("Clicking on 'New Bikes' section");
         hondaBikesPage.navigateToNewBikes();
     }
 
     @When("I click on the \"Upcoming\" bikes section")
     public void clickUpcomingBikes() {
+        logger.info("Clicking on 'Upcoming Bikes' section");
         hondaBikesPage.navigateToUpcomingBikes();
     }
 
     @When("I click on \"All Upcoming Bikes\"")
     public void clickAllUpcomingBike() {
+        logger.info("Clicking on 'All Upcoming Bikes'");
         hondaBikesPage.clickAllUpcomingBikes();
     }
 
     @When("I click on \"Honda\" bikes")
     public void clickHondaBikes() {
+        logger.info("Clicking on 'Honda' bikes filter");
         hondaBikesPage.clickHondaFilter();
     }
 
     @Then("I should see the details of all bikes \\(name,price,expected launch date) priced less than {int}")
     public void priceLessThan(Integer priceLimit) {
+        logger.info("Displaying bikes priced under ₹" + priceLimit);
         hondaBikesPage.displayBikesUnder(priceLimit);
     }
 }

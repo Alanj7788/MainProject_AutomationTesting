@@ -5,23 +5,37 @@ import io.cucumber.java.Before;
 import io.cucumber.java.After;
 import org.openqa.selenium.WebDriver;
 import testRunner.TestRunner;
- 
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 public class Hooks {
+
+    private static final Logger logger = LogManager.getLogger(Hooks.class);
     WebDriver driver;
- 
+
     @Before
-    public void setUp() {
+    public void navigateToHomePage() {
         String browser = TestRunner.getBrowserName();
         if (browser == null) {
-            // Default to chrome if the parameter is not set
-            browser = "chrome";
+            browser = "chrome"; // default fallback
         }
-        System.out.println("Launching browser: " + browser);
-        driver = DriverFactory.initializeDriver(browser);
+
+        logger.info("Setting up driver for browser: {} in thread: {}", browser, Thread.currentThread().getId());
+
+        // ✅ Initialize the driver first
+        DriverFactory.initializeDriver(browser);
+        driver = DriverFactory.getDriver();
+
+        // ✅ Now it's safe to use the driver
+        driver.manage().window().maximize();
+        driver.get("https://www.zigwheels.com/");
+        logger.info("Navigated to ZigWheels homepage");
     }
- 
+
     @After
-    public void tearDown() {
+    public void teardown() {
+        logger.info("Quitting browser session");
         DriverFactory.quitDriver();
     }
 }

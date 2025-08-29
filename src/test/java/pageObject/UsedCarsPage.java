@@ -20,8 +20,8 @@ public class UsedCarsPage {
 	WebDriverWait wait;
 	Actions actions;
 
-	public UsedCarsPage(WebDriver driver) {
-	    this.driver = driver;
+	public UsedCarsPage() {
+		driver=DriverFactory.getDriver();
 	    this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 	    this.actions = new Actions(driver); // ✅ Initialize Actions
 	    PageFactory.initElements(driver, this);

@@ -1,7 +1,10 @@
 package pageObject;
 
+import java.io.File;
 import java.time.Duration;
 
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -57,11 +60,18 @@ public class LoginPage {
         wait.until(ExpectedConditions.visibilityOf(enterMail)).sendKeys(email);
     }
 
-    public void clickNextButton() {
+    public void clickNextButton() throws InterruptedException {
         wait.until(ExpectedConditions.elementToBeClickable(nextButton)).click();
+        Thread.sleep(3000);
+        TakesScreenshot ts=(TakesScreenshot) driver;
+        File source=ts.getScreenshotAs(OutputType.FILE);
+        File target=new File(System.getProperty("user.dir")+"\\screenshot\\error.png");
+        source.renameTo(target);
+    
     }
 
     public String errorMessage() {
         return wait.until(ExpectedConditions.visibilityOf(error)).getText();
+        
     }
 }

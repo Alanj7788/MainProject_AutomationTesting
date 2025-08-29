@@ -1,0 +1,779 @@
+2025-08-29 10:37:08 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 10:37:09 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 10:37:09 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 10:37:09 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 10:37:09 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 10:37:09 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:37:09 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:37:11 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:37:11 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:37:12 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:37:15 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:37:18 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:37:18 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:37:18 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:37:18 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:37:19 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:37:19 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:37:19 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:37:19 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:37:20 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:37:20 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:37:21 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:37:21 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:37:24 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:37:25 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:37:26 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:37:26 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:37:26 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:37:26 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:37:27 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:37:27 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:37:29 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 10:37:29 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:37:29 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:37:29 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:37:29 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 10:37:29 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:37:31 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:37:33 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:37:33 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:37:33 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:37:33 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:37:33 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:37:34 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:37:37 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:37:37 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:37:37 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:37:37 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:37:37 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:37:38 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 10:37:41 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 10:37:41 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 10:37:41 INFO  LoginSteps:69 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:37:41 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:37:41 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:37:44 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 10:37:44 INFO  LoginSteps:69 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:37:44 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:37:44 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:37:44 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 10:37:44 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:37:46 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:37:48 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:37:48 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:37:48 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:37:48 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:37:48 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 10:37:48 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:37:48 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:37:48 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:37:51 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:37:52 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:37:52 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:37:54 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:37:54 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:37:54 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:37:54 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:37:54 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:37:54 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:37:54 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:37:57 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:37:58 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:37:58 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:37:58 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:37:58 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:43:31 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 10:43:31 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 10:43:31 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 10:43:32 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 10:43:32 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 10:43:32 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:43:32 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:43:32 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:43:32 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:43:34 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:43:35 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:43:37 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:43:37 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:43:37 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:43:37 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:43:38 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:43:38 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:43:38 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:43:38 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:43:39 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 10:43:39 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:43:39 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:43:39 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:43:40 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:43:41 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 10:43:41 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:43:42 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:43:46 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:43:46 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:43:46 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:43:46 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:43:47 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:43:47 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:43:47 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:43:47 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:43:47 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:43:48 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:43:49 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 10:43:50 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 10:43:51 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 10:43:51 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 10:43:51 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 10:43:51 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 10:43:51 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:43:51 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:43:51 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:43:51 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:43:51 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:43:51 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:43:53 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 10:43:54 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:43:55 INFO  LoginSteps:69 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:43:55 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:43:55 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:43:57 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 10:43:57 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:43:57 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:43:57 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:43:58 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:43:58 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:43:58 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:43:58 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:43:59 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:44:00 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:44:00 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:44:01 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:44:01 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:44:02 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:44:02 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:44:02 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:44:02 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:44:03 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:44:05 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:44:05 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:44:06 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:06 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:44:07 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:44:07 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:44:07 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:44:07 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:44:07 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:44:08 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:08 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:44:08 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:44:09 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:09 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:44:11 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 10:44:11 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:44:11 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:44:11 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:44:12 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 10:44:12 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:44:13 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:44:16 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:44:16 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 10:44:16 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:44:18 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:44:20 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:44:20 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:44:20 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:44:20 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:44:20 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:44:23 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:44:23 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:44:23 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:44:23 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:44:24 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 10:44:27 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:44:27 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:44:27 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:44:27 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:44:27 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:44:29 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 10:44:30 INFO  LoginSteps:69 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:44:30 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:30 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:44:31 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 10:44:32 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:44:32 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:44:34 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:44:34 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:34 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:44:34 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 10:44:35 INFO  LoginSteps:69 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:44:35 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:35 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:44:36 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 10:44:36 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:44:36 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:44:36 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:44:38 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:44:39 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 10:44:39 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:44:42 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:44:43 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:44:43 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:44:43 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:44:43 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:44:46 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:44:47 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:44:47 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:44:47 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:47 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:44:48 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:44:48 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:44:48 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:44:48 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:44:51 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:44:51 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:44:52 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:44:52 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:44:52 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:46:51 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 10:46:52 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 10:46:52 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 10:46:52 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 38
+2025-08-29 10:46:52 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 37
+2025-08-29 10:46:52 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:46:52 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:46:52 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:46:52 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:46:54 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:46:54 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:46:55 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:46:55 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:46:56 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:46:56 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:46:57 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:46:58 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:46:58 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:46:58 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:46:58 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:46:58 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:46:59 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:46:59 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:47:03 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:47:04 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:47:04 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:47:04 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:47:05 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:47:05 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:47:05 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:47:05 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:47:08 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 38
+2025-08-29 10:47:08 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:47:08 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 37
+2025-08-29 10:47:08 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:47:08 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:47:08 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:47:10 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:47:10 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:47:14 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:47:14 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:47:14 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:47:14 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:47:14 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:47:16 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:47:16 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 10:47:16 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 10:47:16 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 10:47:16 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 10:47:17 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 10:47:19 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 10:47:21 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 10:47:21 INFO  LoginSteps:73 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:47:21 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:47:21 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:47:23 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 10:47:23 INFO  LoginSteps:73 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:47:23 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:47:23 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:47:25 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 38
+2025-08-29 10:47:25 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:47:26 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 37
+2025-08-29 10:47:26 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:47:26 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:47:26 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:47:26 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:47:28 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:47:30 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:47:30 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:47:30 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:47:30 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:47:31 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:47:31 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:47:32 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:47:32 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:47:33 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:47:33 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:47:34 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:47:34 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:47:34 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:47:34 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:47:34 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:47:34 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:47:34 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:47:34 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:55:52 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 10:55:52 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 10:55:52 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 10:55:53 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 10:55:53 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 10:55:53 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:55:53 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:55:53 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:55:53 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:55:55 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:55:58 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:55:59 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:55:59 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:55:59 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:55:59 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:56:01 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:56:01 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:56:02 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:56:02 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:56:02 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:56:02 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:56:03 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:56:03 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:56:05 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:56:06 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:56:06 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:56:06 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:56:08 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:56:08 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:56:08 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:56:08 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:56:11 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 10:56:11 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:56:13 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:56:13 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 10:56:13 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:56:13 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:56:13 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:56:15 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:56:16 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:56:16 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 10:56:16 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 10:56:16 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 10:56:17 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 10:56:19 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:56:19 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 10:56:19 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 10:56:19 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 10:56:19 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 10:56:20 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 10:56:23 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 10:56:23 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 10:56:24 INFO  LoginSteps:70 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:56:24 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:56:24 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:56:26 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 10:56:26 INFO  LoginSteps:70 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 10:56:26 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:56:26 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:56:29 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 10:56:29 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:56:31 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 10:56:31 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:56:31 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:56:31 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:56:31 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:56:32 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:56:33 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:56:33 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:56:34 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:56:34 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 10:56:34 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:56:34 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:56:37 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 10:56:37 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 10:56:38 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:56:38 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:56:39 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:56:39 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:56:39 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:56:40 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 10:56:41 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 10:56:41 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 10:56:41 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:56:41 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:59:44 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 10:59:45 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 10:59:45 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 10:59:45 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 10:59:45 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 10:59:45 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 10:59:45 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 10:59:45 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 10:59:45 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 10:59:47 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 10:59:48 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 10:59:49 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:59:49 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:59:49 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:59:49 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:59:52 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:59:53 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:59:53 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 10:59:53 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 10:59:53 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 10:59:53 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 10:59:54 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 10:59:54 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 10:59:56 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:59:57 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 10:59:57 INFO  Hooks:38 - Quitting browser session
+2025-08-29 10:59:57 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 10:59:59 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 10:59:59 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 11:00:00 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:00:00 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:00:01 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:00:01 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:00:03 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:00:04 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:00:04 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:00:04 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:00:04 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:00:05 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:00:05 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 11:00:05 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 11:00:05 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 11:00:05 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 11:00:07 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:00:08 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 11:00:11 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:00:11 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 11:00:11 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 11:00:11 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 11:00:12 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 11:00:12 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 11:00:12 INFO  LoginSteps:70 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 11:00:12 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:00:12 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:00:15 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 11:00:16 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:00:16 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:00:19 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 11:00:19 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:00:20 INFO  LoginSteps:70 - Error Message displayed: Email or phone
+Forgot email?
+2025-08-29 11:00:20 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:00:20 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:00:21 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:00:21 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:00:21 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:00:21 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:00:23 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:00:23 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:00:23 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:00:23 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:00:25 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 11:00:25 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:00:25 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 11:00:26 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 11:00:26 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:00:26 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:00:29 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:00:29 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:00:29 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:00:29 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:00:31 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:00:31 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:09:43 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 11:09:44 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 11:09:44 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 11:09:44 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:09:44 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:09:44 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:09:44 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:09:45 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:09:45 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:09:46 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:09:47 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:09:53 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:09:53 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 11:09:53 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 11:09:53 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 11:09:53 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:09:53 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 11:09:53 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 11:09:53 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 11:09:54 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 11:09:55 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 11:09:55 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 11:09:55 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 11:09:59 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 11:10:00 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 11:10:00 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 11:10:00 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 11:10:00 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:10:00 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:10:01 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:10:01 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:10:04 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:10:04 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:10:04 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:10:04 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:10:06 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:10:06 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:10:06 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:10:08 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:10:08 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 11:10:09 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:10:09 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 11:10:09 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 11:10:10 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 11:10:12 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:10:12 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 11:10:12 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 11:10:12 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 11:10:13 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 11:10:13 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 11:10:16 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 11:10:16 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 11:10:19 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 11:10:20 INFO  LoginSteps:72 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 11:10:20 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:10:20 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:10:23 INFO  LoginSteps:72 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 11:10:23 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:10:23 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:10:23 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:10:23 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:10:23 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:10:23 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:10:24 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:10:27 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:10:27 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:10:28 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:10:28 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:10:28 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:10:28 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:10:29 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:10:32 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 11:10:32 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 11:10:33 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 11:10:33 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:10:33 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:10:34 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:10:34 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:10:34 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:10:34 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:10:37 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 11:10:37 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 11:10:38 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 11:10:38 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:10:38 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:12:35 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 11:12:36 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 11:12:36 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 11:12:36 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 11:12:36 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 11:12:36 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:12:36 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:12:36 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:12:36 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:12:38 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:12:39 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:12:40 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:12:40 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 11:12:41 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 11:12:41 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 11:12:42 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 11:12:42 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 11:12:43 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:12:43 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 11:12:43 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 11:12:43 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 11:12:44 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 11:12:44 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 11:12:47 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 11:12:48 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 11:12:49 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:12:49 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:12:49 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 11:12:50 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 11:12:50 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:12:50 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:12:54 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 11:12:54 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:12:54 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 11:12:54 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:12:54 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:12:54 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:12:57 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:12:58 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:12:59 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:12:59 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 11:13:01 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:13:01 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 11:13:01 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 11:13:01 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 11:13:01 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 11:13:01 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 11:13:01 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 11:13:01 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 11:13:05 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 11:13:05 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 11:13:08 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 11:13:08 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 11:13:12 INFO  LoginSteps:73 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 11:13:12 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:13:12 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:13:12 INFO  LoginSteps:73 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 11:13:12 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:13:12 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:13:15 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 36
+2025-08-29 11:13:15 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:13:15 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:13:15 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:13:15 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 37
+2025-08-29 11:13:15 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:13:16 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:13:18 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:13:22 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:13:22 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:13:22 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:13:22 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:13:22 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:13:22 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:13:22 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:13:22 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:13:25 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 11:13:25 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 11:13:26 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 11:13:26 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 11:13:27 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 11:13:27 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:13:27 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:13:27 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 11:13:27 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:13:27 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:16:25 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 11:16:26 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 11:16:26 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 11:16:26 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:16:26 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:16:26 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:16:26 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:16:26 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:16:26 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:16:28 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:16:28 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:16:30 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:16:30 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 11:16:31 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 11:16:31 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 11:16:31 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 11:16:32 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 11:16:33 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:16:33 INFO  HondaBikesSteps:29 - Verifying home page
+2025-08-29 11:16:33 INFO  HondaBikesSteps:31 - Verified Home Page Successfully
+2025-08-29 11:16:33 INFO  HondaBikesSteps:38 - Clicking on 'New Bikes' section
+2025-08-29 11:16:34 INFO  HondaBikesSteps:44 - Clicking on 'Upcoming Bikes' section
+2025-08-29 11:16:34 INFO  HondaBikesSteps:50 - Clicking on 'All Upcoming Bikes'
+2025-08-29 11:16:38 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 11:16:38 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 11:16:39 INFO  HondaBikesSteps:56 - Clicking on 'Honda' bikes filter
+2025-08-29 11:16:39 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:16:39 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:16:40 INFO  HondaBikesSteps:62 - Displaying bikes priced under ₹400000
+2025-08-29 11:16:40 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:16:40 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:16:44 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:16:44 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:16:44 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:16:44 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:16:44 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:16:44 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:16:46 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:16:46 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:16:48 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:16:48 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 11:16:48 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 11:16:48 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 11:16:49 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 11:16:52 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:16:52 INFO  LoginSteps:32 - Navigating to ZigWheels website
+2025-08-29 11:16:52 INFO  LoginSteps:35 - LoginPage object initialized
+2025-08-29 11:16:52 INFO  LoginSteps:40 - Clicking on Login button
+2025-08-29 11:16:52 INFO  LoginSteps:46 - Selecting 'Login with Google'
+2025-08-29 11:16:53 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 11:16:55 INFO  LoginSteps:53 - Entering email: test@gmail.com
+2025-08-29 11:16:57 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 11:16:58 INFO  LoginSteps:60 - Clicking on Next button
+2025-08-29 11:17:00 INFO  LoginSteps:72 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 11:17:00 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:17:00 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:17:02 INFO  LoginSteps:72 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 11:17:02 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:17:02 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:17:07 INFO  Hooks:24 - Setting up driver for browser: edge in thread: 36
+2025-08-29 11:17:07 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 11:17:08 INFO  Hooks:24 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 11:17:08 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 11:17:08 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 11:17:08 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 11:17:08 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 11:17:10 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:17:10 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:17:10 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:17:10 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:17:11 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 11:17:16 INFO  Hooks:33 - Navigated to ZigWheels homepage
+2025-08-29 11:17:16 INFO  UsedCarsSteps:30 - Navigating to ZigWheels homepage
+2025-08-29 11:17:16 INFO  UsedCarsSteps:33 - UsedCarsPage object initialized
+2025-08-29 11:17:16 INFO  UsedCarsSteps:38 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 11:17:18 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 11:17:18 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 11:17:18 INFO  UsedCarsSteps:44 - Selecting location: Chennai from used car cities
+2025-08-29 11:17:19 INFO  UsedCarsSteps:50 - Retrieving popular used car models for Chennai
+2025-08-29 11:17:19 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 11:17:19 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:17:19 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 11:17:19 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
+2025-08-29 11:17:19 INFO  Hooks:38 - Quitting browser session
+2025-08-29 11:17:19 INFO  DriverFactory:46 - Quitting browser session

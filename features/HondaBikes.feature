@@ -1,6 +1,7 @@
+
 Feature: Display Upcoming Honda Bikes Under 4 Lakh
 Scenario: Find and display upcoming Honda bikes under 4 Lakh
- 	Given open zigwheels site
+ 	Given verify it is home page
  	When I click on the "New Bikes" section
  	And I click on the "Upcoming" bikes section
  	And I click on "All Upcoming Bikes"
