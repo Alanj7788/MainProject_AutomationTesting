@@ -13,6 +13,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import factory.DriverFactory;
+import utilities.ExcelWriter; // ✅ Added for Apache POI integration
 
 public class LoginPage {
 
@@ -20,7 +21,7 @@ public class LoginPage {
     WebDriverWait wait;
 
     public LoginPage() {
-        driver=DriverFactory.getDriver();
+        driver = DriverFactory.getDriver();
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
         PageFactory.initElements(driver, this);
     }
@@ -39,8 +40,6 @@ public class LoginPage {
 
     @FindBy(xpath = "//div[@class='yTaH4c']")
     private WebElement error;
-
-    // Actions with explicit waits
 
     public void clickLoginButton() {
         wait.until(ExpectedConditions.elementToBeClickable(loginButton)).click();
@@ -63,15 +62,15 @@ public class LoginPage {
     public void clickNextButton() throws InterruptedException {
         wait.until(ExpectedConditions.elementToBeClickable(nextButton)).click();
         Thread.sleep(3000);
-        TakesScreenshot ts=(TakesScreenshot) driver;
-        File source=ts.getScreenshotAs(OutputType.FILE);
-        File target=new File(System.getProperty("user.dir")+"\\screenshot\\error.png");
+        TakesScreenshot ts = (TakesScreenshot) driver;
+        File source = ts.getScreenshotAs(OutputType.FILE);
+        File target = new File(System.getProperty("user.dir") + "\\screenshot\\error.png");
         source.renameTo(target);
-    
     }
 
     public String errorMessage() {
-        return wait.until(ExpectedConditions.visibilityOf(error)).getText();
-        
+        String errorText = wait.until(ExpectedConditions.visibilityOf(error)).getText();
+        ExcelWriter.MainDetails.get().add(new String[]{errorText}); // ✅ Apache POI write
+        return errorText;
     }
 }

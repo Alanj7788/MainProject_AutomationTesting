@@ -12,6 +12,7 @@ import io.cucumber.java.en.When;
 import pageObject.HomePage;
 import pageObject.UsedCarsPage;
 import factory.DriverFactory;
+import utilities.ExcelWriter; // ✅ Added for Apache POI integration
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -51,8 +52,8 @@ public class UsedCarsSteps {
         List<String> popularModels = usedCarsPage.getPopularModels();
         logger.info("Popular Used Car Models in Chennai:");
         for (String model : popularModels) {
-//            logger.info(model);
             System.out.println(model);
+            ExcelWriter.MainDetails.get().add(new String[]{model}); // ✅ Apache POI write
         }
     }
 }

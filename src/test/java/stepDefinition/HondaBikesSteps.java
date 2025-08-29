@@ -5,7 +5,10 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObject.HondaBikesPage;
 import pageObject.HomePage;
+import utilities.ExcelWriter; // ✅ Added for Apache POI integration
+
 import java.time.Duration;
+import java.util.List;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -30,7 +33,6 @@ public class HondaBikesSteps {
         h.checkHomePage();
         logger.info("Verified Home Page Successfully");
         hondaBikesPage = new HondaBikesPage(); 
-        
     }
 
     @When("I click on the \"New Bikes\" section")
@@ -61,5 +63,8 @@ public class HondaBikesSteps {
     public void priceLessThan(Integer priceLimit) {
         logger.info("Displaying bikes priced under ₹" + priceLimit);
         hondaBikesPage.displayBikesUnder(priceLimit);
+
+        // ✅ Optional debug output for Excel content
+        ExcelWriter.MainDetails.get().forEach(arr -> logger.info("Excel Entry: " + String.join(" | ", arr)));
     }
 }

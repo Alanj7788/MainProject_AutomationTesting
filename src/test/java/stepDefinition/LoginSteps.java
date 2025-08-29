@@ -4,11 +4,9 @@ import java.io.File;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import org.openqa.selenium.By;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import factory.DriverFactory;
@@ -17,12 +15,13 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObject.HomePage;
 import pageObject.LoginPage;
+import utilities.ExcelWriter; // ✅ Added for Apache POI integration
 
 public class LoginSteps {
 
     private static final Logger logger = LogManager.getLogger(LoginSteps.class);
 
-    WebDriver driver=DriverFactory.getDriver();
+    WebDriver driver = DriverFactory.getDriver();
     WebDriverWait wait;
     private LoginPage login;
     HomePage h = new HomePage();
@@ -58,19 +57,16 @@ public class LoginSteps {
     @When("click on next Button")
     public void clickNext() throws InterruptedException {
         logger.info("Clicking on Next button");
-        
         login.clickNextButton();
-
-        
-       
     }
 
     @Then("an error message should be displayed")
     public void errorMessageDisplay() throws Throwable {
-       
         String error = login.errorMessage();
         logger.info("Error Message displayed: " + error);
         System.out.println("Error Message: " + error);
 
-}
+        // ✅ Apache POI integration: write error to Excel
+        ExcelWriter.MainDetails.get().add(new String[]{error});
+    }
 }

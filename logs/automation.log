@@ -777,3 +777,155 @@ Try using a different browser. If you’re already using a supported browser, yo
 2025-08-29 11:17:19 INFO  UsedCarsSteps:52 - Popular Used Car Models in Chennai:
 2025-08-29 11:17:19 INFO  Hooks:38 - Quitting browser session
 2025-08-29 11:17:19 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 17:50:08 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspace\seleniumwebdriver\MainProjectNew\testng.xml
+
+2025-08-29 17:50:09 INFO  TestRunner:30 - Browser set for execution: edge
+2025-08-29 17:50:09 INFO  TestRunner:30 - Browser set for execution: chrome
+2025-08-29 17:50:09 INFO  Hooks:28 - Excel sheet name set for this thread: Test_Run_20250829_175009
+2025-08-29 17:50:09 INFO  Hooks:28 - Excel sheet name set for this thread: Test_Run_20250829_175009
+2025-08-29 17:50:09 INFO  Hooks:37 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 17:50:09 INFO  Hooks:37 - Setting up driver for browser: edge in thread: 36
+2025-08-29 17:50:09 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 17:50:09 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 17:50:11 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 17:50:11 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 17:50:12 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 17:50:14 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 17:50:16 INFO  Hooks:43 - Navigated to ZigWheels homepage
+2025-08-29 17:50:16 INFO  HondaBikesSteps:32 - Verifying home page
+2025-08-29 17:50:16 INFO  HondaBikesSteps:34 - Verified Home Page Successfully
+2025-08-29 17:50:16 INFO  HondaBikesSteps:40 - Clicking on 'New Bikes' section
+2025-08-29 17:50:17 INFO  HondaBikesSteps:46 - Clicking on 'Upcoming Bikes' section
+2025-08-29 17:50:17 INFO  HondaBikesSteps:52 - Clicking on 'All Upcoming Bikes'
+2025-08-29 17:50:19 INFO  Hooks:43 - Navigated to ZigWheels homepage
+2025-08-29 17:50:19 INFO  HondaBikesSteps:32 - Verifying home page
+2025-08-29 17:50:19 INFO  HondaBikesSteps:34 - Verified Home Page Successfully
+2025-08-29 17:50:19 INFO  HondaBikesSteps:40 - Clicking on 'New Bikes' section
+2025-08-29 17:50:22 INFO  HondaBikesSteps:58 - Clicking on 'Honda' bikes filter
+2025-08-29 17:50:22 INFO  HondaBikesSteps:64 - Displaying bikes priced under ₹400000
+2025-08-29 17:50:23 INFO  HondaBikesSteps:46 - Clicking on 'Upcoming Bikes' section
+2025-08-29 17:50:23 INFO  HondaBikesSteps:68 - Excel Entry: Honda Activa 7G | Rs. 79,000 | Expected Launch : Oct 2025
+2025-08-29 17:50:23 INFO  HondaBikesSteps:52 - Clicking on 'All Upcoming Bikes'
+2025-08-29 17:50:24 INFO  Hooks:71 - Written scenario result to Excel: Find and display upcoming Honda bikes under 4 Lakh - PASSED - Honda Activa 7G,Rs. 79,000,Expected Launch : Oct 2025
+2025-08-29 17:50:24 INFO  Hooks:72 - Quitting browser session
+2025-08-29 17:50:24 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 17:50:27 INFO  HondaBikesSteps:58 - Clicking on 'Honda' bikes filter
+2025-08-29 17:50:27 INFO  HondaBikesSteps:64 - Displaying bikes priced under ₹400000
+2025-08-29 17:50:28 INFO  HondaBikesSteps:68 - Excel Entry: Honda Activa 7G | Rs. 79,000 | Expected Launch : Oct 2025
+2025-08-29 17:50:28 INFO  Hooks:71 - Written scenario result to Excel: Find and display upcoming Honda bikes under 4 Lakh - PASSED - Honda Activa 7G,Rs. 79,000,Expected Launch : Oct 2025
+2025-08-29 17:50:28 INFO  Hooks:72 - Quitting browser session
+2025-08-29 17:50:28 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 17:50:28 INFO  Hooks:37 - Setting up driver for browser: edge in thread: 36
+2025-08-29 17:50:28 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 17:50:30 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 17:50:31 INFO  Hooks:37 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 17:50:31 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 17:50:31 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 17:50:31 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 17:50:31 INFO  Hooks:43 - Navigated to ZigWheels homepage
+2025-08-29 17:50:31 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 17:50:31 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 17:50:31 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 17:50:32 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 17:50:33 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 17:50:35 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 17:50:38 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 17:50:40 INFO  Hooks:43 - Navigated to ZigWheels homepage
+2025-08-29 17:50:40 INFO  LoginSteps:31 - Navigating to ZigWheels website
+2025-08-29 17:50:40 INFO  LoginSteps:34 - LoginPage object initialized
+2025-08-29 17:50:40 INFO  LoginSteps:39 - Clicking on Login button
+2025-08-29 17:50:40 INFO  LoginSteps:45 - Selecting 'Login with Google'
+2025-08-29 17:50:42 INFO  LoginSteps:66 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 17:50:42 INFO  Hooks:71 - Written scenario result to Excel: Attempting login with an invalid email - PASSED - This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 17:50:42 INFO  Hooks:72 - Quitting browser session
+2025-08-29 17:50:42 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 17:50:44 INFO  LoginSteps:52 - Entering email: test@gmail.com
+2025-08-29 17:50:46 INFO  Hooks:37 - Setting up driver for browser: edge in thread: 36
+2025-08-29 17:50:46 INFO  DriverFactory:19 - Initializing browser: edge
+2025-08-29 17:50:47 INFO  LoginSteps:59 - Clicking on Next button
+2025-08-29 17:50:48 INFO  DriverFactory:30 - Edge browser launched successfully
+2025-08-29 17:50:50 INFO  Hooks:43 - Navigated to ZigWheels homepage
+2025-08-29 17:50:50 INFO  UsedCarsSteps:31 - Navigating to ZigWheels homepage
+2025-08-29 17:50:50 INFO  UsedCarsSteps:34 - UsedCarsPage object initialized
+2025-08-29 17:50:50 INFO  UsedCarsSteps:39 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 17:50:51 INFO  LoginSteps:66 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 17:50:51 INFO  Hooks:71 - Written scenario result to Excel: Attempting login with an invalid email - PASSED - This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-08-29 17:50:51 INFO  Hooks:72 - Quitting browser session
+2025-08-29 17:50:51 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 17:50:53 INFO  UsedCarsSteps:45 - Selecting location: Chennai from used car cities
+2025-08-29 17:50:54 INFO  UsedCarsSteps:51 - Retrieving popular used car models for Chennai
+2025-08-29 17:50:55 INFO  UsedCarsSteps:53 - Popular Used Car Models in Chennai:
+2025-08-29 17:50:55 INFO  Hooks:71 - Written scenario result to Excel: Find used cars in Chennai - PASSED - Mahindra XUV500 Mahindra XUV500 W9 AT BSIV
+Volkswagen Polo 2009-2014 Volkswagen Polo Petrol Comfortline 1.2L
+Tata Safari Storme Tata Safari Storme VX
+Tata Nexon 2020-2023 Tata Nexon XZ Plus BSVI
+Lexus ES Lexus ES 300h Exquisite
+Maruti Celerio X Maruti Celerio X AMT ZXI Option BSIV
+BMW X5 BMW X5 xDrive30d xLine
+Hyundai Verna 2016-2017 Hyundai Verna 1.6 VTVT SX Option
+Honda Amaze 2016-2021 Honda Amaze VX Diesel
+Maruti Swift 2018 Maruti Swift ZXI
+Ford EcoSport 2013-2015 Ford Ecosport 1.0 Ecoboost Titanium
+Jeep Compass 2017-2021 Jeep Compass 1.4 Limited
+Mahindra XUV500 Mahindra XUV500 W9 AT BSIV
+Tata Nexon 2020-2023 Tata Nexon XZ Plus Dark Edition Diesel BSVI
+Volkswagen Polo 2009-2014 Volkswagen Polo Petrol Comfortline 1.2L
+Tata Safari Storme Tata Safari Storme VX
+Tata Nexon 2020-2023 Tata Nexon XZ Plus BSVI
+Lexus ES Lexus ES 300h Exquisite
+Maruti Celerio X Maruti Celerio X AMT ZXI Option BSIV
+BMW X5 BMW X5 xDrive30d xLine
+Hyundai Verna 2016-2017 Hyundai Verna 1.6 VTVT SX Option
+Honda Amaze 2016-2021 Honda Amaze VX Diesel
+Maruti Swift 2018 Maruti Swift ZXI
+Ford EcoSport 2013-2015 Ford Ecosport 1.0 Ecoboost Titanium
+Jeep Compass 2017-2021 Jeep Compass 1.4 Limited
+2025-08-29 17:50:55 INFO  Hooks:72 - Quitting browser session
+2025-08-29 17:50:55 INFO  DriverFactory:46 - Quitting browser session
+2025-08-29 17:50:55 INFO  Hooks:37 - Setting up driver for browser: chrome in thread: 35
+2025-08-29 17:50:55 INFO  DriverFactory:19 - Initializing browser: chrome
+2025-08-29 17:50:55 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-29 17:50:55 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2403622\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-29 17:50:57 INFO  DriverFactory:24 - Chrome browser launched successfully
+2025-08-29 17:51:04 INFO  Hooks:43 - Navigated to ZigWheels homepage
+2025-08-29 17:51:04 INFO  UsedCarsSteps:31 - Navigating to ZigWheels homepage
+2025-08-29 17:51:04 INFO  UsedCarsSteps:34 - UsedCarsPage object initialized
+2025-08-29 17:51:04 INFO  UsedCarsSteps:39 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-08-29 17:51:08 INFO  UsedCarsSteps:45 - Selecting location: Chennai from used car cities
+2025-08-29 17:51:08 INFO  UsedCarsSteps:51 - Retrieving popular used car models for Chennai
+2025-08-29 17:51:09 INFO  UsedCarsSteps:53 - Popular Used Car Models in Chennai:
+2025-08-29 17:51:09 INFO  Hooks:71 - Written scenario result to Excel: Find used cars in Chennai - PASSED - Hyundai Grand i10 2013-2016 Hyundai Grand i10 Sportz
+Mahindra XUV500 Mahindra XUV500 W9 AT BSIV
+Tata Safari Storme Tata Safari Storme VX
+Tata Nexon 2020-2023 Tata Nexon XZ Plus BSVI
+Lexus ES Lexus ES 300h Exquisite
+Maruti Celerio X Maruti Celerio X AMT ZXI Option BSIV
+BMW X5 BMW X5 xDrive30d xLine
+Hyundai Verna 2016-2017 Hyundai Verna 1.6 VTVT SX Option
+Honda Amaze 2016-2021 Honda Amaze VX Diesel
+Maruti Swift 2018 Maruti Swift ZXI
+Ford EcoSport 2013-2015 Ford Ecosport 1.0 Ecoboost Titanium
+Jeep Compass 2017-2021 Jeep Compass 1.4 Limited
+Hyundai Grand i10 2013-2016 Hyundai Grand i10 Sportz
+Mahindra XUV500 Mahindra XUV500 W9 AT BSIV
+Tata Safari Storme Tata Safari Storme VX
+Tata Nexon 2020-2023 Tata Nexon XZ Plus BSVI
+Lexus ES Lexus ES 300h Exquisite
+Maruti Celerio X Maruti Celerio X AMT ZXI Option BSIV
+BMW X5 BMW X5 xDrive30d xLine
+Hyundai Verna 2016-2017 Hyundai Verna 1.6 VTVT SX Option
+Honda Amaze 2016-2021 Honda Amaze VX Diesel
+Maruti Swift 2018 Maruti Swift ZXI
+Ford EcoSport 2013-2015 Ford Ecosport 1.0 Ecoboost Titanium
+Jeep Compass 2017-2021 Jeep Compass 1.4 Limited
+2025-08-29 17:51:09 INFO  Hooks:72 - Quitting browser session
+2025-08-29 17:51:09 INFO  DriverFactory:46 - Quitting browser session
