@@ -13,7 +13,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import factory.DriverFactory;
-import utilities.ExcelWriter; // ✅ Added for Apache POI integration
+import utilities.configReader;
 
 public class LoginPage {
 
@@ -22,7 +22,8 @@ public class LoginPage {
 
     public LoginPage() {
         driver = DriverFactory.getDriver();
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        int timeout = Integer.parseInt(configReader.get("explicitWait"));
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
         PageFactory.initElements(driver, this);
     }
 
@@ -62,15 +63,15 @@ public class LoginPage {
     public void clickNextButton() throws InterruptedException {
         wait.until(ExpectedConditions.elementToBeClickable(nextButton)).click();
         Thread.sleep(3000);
+
         TakesScreenshot ts = (TakesScreenshot) driver;
         File source = ts.getScreenshotAs(OutputType.FILE);
-        File target = new File(System.getProperty("user.dir") + "\\screenshot\\error.png");
+        String screenshotPath = configReader.get("screenshotPath");
+        File target = new File(screenshotPath);
         source.renameTo(target);
     }
 
     public String errorMessage() {
-        String errorText = wait.until(ExpectedConditions.visibilityOf(error)).getText();
-        ExcelWriter.MainDetails.get().add(new String[]{errorText}); // ✅ Apache POI write
-        return errorText;
+        return wait.until(ExpectedConditions.visibilityOf(error)).getText();
     }
 }

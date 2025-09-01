@@ -3,11 +3,10 @@ package factory;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
-
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-
 import io.github.bonigarcia.wdm.WebDriverManager;
+import utilities.configReader;
 
 public class DriverFactory {
 
@@ -15,7 +14,6 @@ public class DriverFactory {
     private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
     public static WebDriver initializeDriver(String browser) {
-
         logger.info("Initializing browser: " + browser);
 
         if (browser.equalsIgnoreCase("chrome")) {
@@ -24,8 +22,8 @@ public class DriverFactory {
             logger.info("Chrome browser launched successfully");
 
         } else if (browser.equalsIgnoreCase("edge")) {
-            System.setProperty("webdriver.edge.driver",
-                    "C:\\Users\\2403622\\Downloads\\edgedriver_win64\\msedgedriver.exe");
+            String edgePath = configReader.get("edgeDriverPath");
+            System.setProperty("webdriver.edge.driver", edgePath);
             driver.set(new EdgeDriver());
             logger.info("Edge browser launched successfully");
 

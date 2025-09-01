@@ -9,6 +9,7 @@ import testRunner.TestRunner;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import utilities.ExcelWriter;
+import utilities.configReader;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -30,7 +31,7 @@ public class Hooks {
 
         String browser = TestRunner.getBrowserName();
         if (browser == null) {
-            browser = "chrome"; // default fallback
+            browser = configReader.get("browser");
         }
 
         scenario.attach("Browser: " + browser, "text/plain", "Browser Info");
@@ -39,8 +40,8 @@ public class Hooks {
         DriverFactory.initializeDriver(browser);
         driver = DriverFactory.getDriver();
         driver.manage().window().maximize();
-        driver.get("https://www.zigwheels.com/");
-        logger.info("Navigated to ZigWheels homepage");
+        driver.get(configReader.get("baseUrl"));
+        logger.info("Navigated to homepage");
     }
 
     @After
@@ -48,8 +49,10 @@ public class Hooks {
         String browser = TestRunner.getBrowserName();
         String scenarioName = scenario.getName();
         String scenarioStatus = scenario.getStatus().toString();
-        String fileName = "ScenarioResults_" + browser + ".xlsx";
         String sheet = sheetName.get();
+
+        String outputPath = configReader.get("excelOutputPath");
+        String fileName = outputPath + "ScenarioResults_" + browser + ".xlsx";
 
         List<String[]> details = ExcelWriter.MainDetails.get();
 

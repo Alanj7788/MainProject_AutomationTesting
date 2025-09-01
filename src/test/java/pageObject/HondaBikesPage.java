@@ -14,7 +14,8 @@ import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import factory.DriverFactory;
-import utilities.ExcelWriter; // ✅ Added for Apache POI integration
+import utilities.ExcelWriter;
+import utilities.configReader;
 
 public class HondaBikesPage {
 
@@ -23,9 +24,10 @@ public class HondaBikesPage {
     Actions actions;
 
     public HondaBikesPage() {
-        this.driver = DriverFactory.getDriver(); // ✅ Use DriverFactory to get the driver
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        this.actions = new Actions(driver); // ✅ Initialize Actions with driver
+        this.driver = DriverFactory.getDriver();
+        int timeout = Integer.parseInt(configReader.get("explicitWait"));
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
+        this.actions = new Actions(driver);
         PageFactory.initElements(driver, this);
     }
 
@@ -69,6 +71,11 @@ public class HondaBikesPage {
         actions.moveToElement(hondaFilter).click().perform();
     }
 
+    public void displayBikesUnderConfiguredLimit() {
+        double priceLimit = Double.parseDouble(configReader.get("bikePriceLimit"));
+        displayBikesUnder(priceLimit);
+    }
+
     public void displayBikesUnder(double priceLimit) {
         boolean found = false;
 
@@ -99,7 +106,6 @@ public class HondaBikesPage {
                     System.out.println("Launch Date: " + launchDate);
                     found = true;
 
-                    // ✅ Apache POI integration: write to Excel
                     ExcelWriter.MainDetails.get().add(new String[]{bikeName, bikePriceStr, launchDate});
                 }
             }
@@ -110,7 +116,6 @@ public class HondaBikesPage {
             ExcelWriter.MainDetails.get().add(new String[]{"Empty"});
         }
 
-        // ✅ Optional debug output
         ExcelWriter.MainDetails.get().forEach(arr -> System.out.println("debug: " + String.join(" | ", arr)));
     }
 }

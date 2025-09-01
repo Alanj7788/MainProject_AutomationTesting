@@ -13,7 +13,8 @@ import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import factory.DriverFactory;
-import utilities.ExcelWriter; // ✅ Added for Apache POI integration
+import utilities.ExcelWriter;
+import utilities.configReader;
 
 public class UsedCarsPage {
 
@@ -22,9 +23,10 @@ public class UsedCarsPage {
     Actions actions;
 
     public UsedCarsPage() {
-        driver = DriverFactory.getDriver();
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        this.actions = new Actions(driver); // ✅ Initialize Actions
+        this.driver = DriverFactory.getDriver();
+        int timeout = Integer.parseInt(configReader.get("explicitWait"));
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
+        this.actions = new Actions(driver);
         PageFactory.initElements(driver, this);
     }
 
@@ -42,21 +44,22 @@ public class UsedCarsPage {
         usedCarsLink.click();
     }
 
-    public void selectLocation(String location) {
+    public void selectConfiguredLocation() {
+        String location = configReader.get("usedCarsLocation");
         driver.findElement(By.xpath("//a[text()='" + location + " ']")).click();
     }
 
     public List<String> getPopularModels() {
         List<String> popularModels = new ArrayList<>();
-        List<WebElement> l = popularModelElements;
 
-        for (int i = 1; i <= l.size(); i++) {
+        for (int i = 1; i <= popularModelElements.size(); i++) {
             try {
                 WebElement e = driver.findElement(By.xpath("(//a[@data-track-label='Car-name'])[" + i + "]"));
-                popularModels.add(e.getText());
-                ExcelWriter.MainDetails.get().add(new String[]{e.getText()}); // ✅ Apache POI write
+                String modelName = e.getText();
+                popularModels.add(modelName);
+                ExcelWriter.MainDetails.get().add(new String[]{modelName});
             } catch (Exception e) {
-                i--;
+                i--; // retry if element not found
             }
         }
 

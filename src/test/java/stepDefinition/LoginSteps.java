@@ -1,11 +1,7 @@
 package stepDefinition;
 
-import java.io.File;
-
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import org.openqa.selenium.OutputType;
-import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
@@ -15,7 +11,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObject.HomePage;
 import pageObject.LoginPage;
-import utilities.ExcelWriter; // ✅ Added for Apache POI integration
+import utilities.ExcelWriter;
 
 public class LoginSteps {
 
@@ -30,7 +26,7 @@ public class LoginSteps {
     public void navigateToSite() {
         logger.info("Navigating to ZigWheels website");
         h.checkHomePage();
-        login = new LoginPage(); // ✅ Now safe to instantiate
+        login = new LoginPage();
         logger.info("LoginPage object initialized");
     }
 
@@ -66,7 +62,7 @@ public class LoginSteps {
         logger.info("Error Message displayed: " + error);
         System.out.println("Error Message: " + error);
 
-        // ✅ Apache POI integration: write error to Excel
+        // ✅ Single write to Excel
         ExcelWriter.MainDetails.get().add(new String[]{error});
     }
 }

@@ -1,6 +1,5 @@
 package stepDefinition;
 
-import java.time.Duration;
 import java.util.List;
 
 import org.openqa.selenium.WebDriver;
@@ -12,7 +11,8 @@ import io.cucumber.java.en.When;
 import pageObject.HomePage;
 import pageObject.UsedCarsPage;
 import factory.DriverFactory;
-import utilities.ExcelWriter; // ✅ Added for Apache POI integration
+import utilities.ExcelWriter;
+import utilities.configReader;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -30,7 +30,7 @@ public class UsedCarsSteps {
     public void the_user_is_on_the_zig_wheels_homepage() {
         logger.info("Navigating to ZigWheels homepage");
         h.checkHomePage();
-        usedCarsPage = new UsedCarsPage(); // ✅ Pass driver explicitly
+        usedCarsPage = new UsedCarsPage();
         logger.info("UsedCarsPage object initialized");
     }
 
@@ -41,19 +41,25 @@ public class UsedCarsSteps {
     }
 
     @When("selects {string} from the used car cities")
-    public void selects_from_the_used_car_cities(String location) {
-        logger.info("Selecting location: " + location + " from used car cities");
-        usedCarsPage.selectLocation(location);
+    public void selects_from_the_used_car_cities(String locationFromFeature) {
+        String configuredLocation = configReader.get("usedCarsLocation");
+        if (!locationFromFeature.equalsIgnoreCase(configuredLocation)) {
+            logger.warn("Location from feature file (" + locationFromFeature + ") does not match configured location (" + configuredLocation + ")");
+        } else {
+            logger.info("Location matches config: " + configuredLocation);
+        }
+        usedCarsPage.selectConfiguredLocation(); // Always uses config value
     }
 
     @Then("the used cars list for Chennai is printed to the console")
     public void the_names_of_the_cars_are_printed_to_the_console() {
-        logger.info("Retrieving popular used car models for Chennai");
+        String location = configReader.get("usedCarsLocation");
+        logger.info("Retrieving popular used car models for: " + location);
         List<String> popularModels = usedCarsPage.getPopularModels();
-        logger.info("Popular Used Car Models in Chennai:");
+        logger.info("Popular Used Car Models in " + location + ":");
         for (String model : popularModels) {
             System.out.println(model);
-            ExcelWriter.MainDetails.get().add(new String[]{model}); // ✅ Apache POI write
+            ExcelWriter.MainDetails.get().add(new String[]{model});
         }
     }
 }
