@@ -59,7 +59,7 @@ public class UsedCarsPage {
                 popularModels.add(modelName);
                 ExcelWriter.MainDetails.get().add(new String[]{modelName});
             } catch (Exception e) {
-                i--; // retry if element not found
+                i--; 
             }
         }
 

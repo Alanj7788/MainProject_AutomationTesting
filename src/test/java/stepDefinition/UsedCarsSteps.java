@@ -48,7 +48,7 @@ public class UsedCarsSteps {
         } else {
             logger.info("Location matches config: " + configuredLocation);
         }
-        usedCarsPage.selectConfiguredLocation(); // Always uses config value
+        usedCarsPage.selectConfiguredLocation();
     }
 
     @Then("the used cars list for Chennai is printed to the console")
@@ -58,7 +58,6 @@ public class UsedCarsSteps {
         List<String> popularModels = usedCarsPage.getPopularModels();
         logger.info("Popular Used Car Models in " + location + ":");
         for (String model : popularModels) {
-            System.out.println(model);
             ExcelWriter.MainDetails.get().add(new String[]{model});
         }
     }

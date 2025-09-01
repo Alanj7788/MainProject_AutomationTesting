@@ -60,9 +60,6 @@ public class LoginSteps {
     public void errorMessageDisplay() throws Throwable {
         String error = login.errorMessage();
         logger.info("Error Message displayed: " + error);
-        System.out.println("Error Message: " + error);
-
-        // ✅ Single write to Excel
         ExcelWriter.MainDetails.get().add(new String[]{error});
     }
 }

@@ -101,9 +101,6 @@ public class HondaBikesPage {
                 }
 
                 if (price < priceLimit) {
-                    System.out.println("\nBike Name: " + bikeName);
-                    System.out.println("Price: " + bikePriceStr);
-                    System.out.println("Launch Date: " + launchDate);
                     found = true;
 
                     ExcelWriter.MainDetails.get().add(new String[]{bikeName, bikePriceStr, launchDate});
@@ -116,6 +113,6 @@ public class HondaBikesPage {
             ExcelWriter.MainDetails.get().add(new String[]{"Empty"});
         }
 
-        ExcelWriter.MainDetails.get().forEach(arr -> System.out.println("debug: " + String.join(" | ", arr)));
+       // ExcelWriter.MainDetails.get().forEach(arr -> System.out.println("debug: " + String.join(" | ", arr)));
     }
 }

@@ -590,3 +590,150 @@ Maruti Dzire 2017-2020 Maruti Swift Dzire AMT VDI
 Nissan Micra 2012-2017 Nissan Micra XL
 2025-09-01 11:28:08 INFO  Hooks:75 - Quitting browser session
 2025-09-01 11:28:08 INFO  DriverFactory:44 - Quitting browser session
+2025-09-01 11:42:14 INFO  Utils:112 - [TestNG] Running:
+  C:\automation\cohortworkspace\MainProjectNew\testng.xml
+
+2025-09-01 11:42:16 INFO  TestRunner:34 - Browser set for execution: chrome
+2025-09-01 11:42:16 INFO  TestRunner:34 - Browser set for execution: edge
+2025-09-01 11:42:16 INFO  Hooks:29 - Excel sheet name set for this thread: Test_Run_20250901_114216
+2025-09-01 11:42:16 INFO  Hooks:29 - Excel sheet name set for this thread: Test_Run_20250901_114216
+2025-09-01 11:42:16 INFO  Hooks:38 - Setting up driver for browser: edge in thread: 36
+2025-09-01 11:42:16 INFO  Hooks:38 - Setting up driver for browser: chrome in thread: 35
+2025-09-01 11:42:16 INFO  DriverFactory:17 - Initializing browser: chrome
+2025-09-01 11:42:16 INFO  DriverFactory:17 - Initializing browser: edge
+2025-09-01 11:42:18 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-09-01 11:42:18 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2401211\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-09-01 11:42:22 INFO  DriverFactory:22 - Chrome browser launched successfully
+2025-09-01 11:42:23 INFO  Hooks:44 - Navigated to homepage
+2025-09-01 11:42:23 INFO  HondaBikesSteps:32 - Verifying home page
+2025-09-01 11:42:23 INFO  DriverFactory:28 - Edge browser launched successfully
+2025-09-01 11:42:30 INFO  HondaBikesSteps:34 - Verified Home Page Successfully
+2025-09-01 11:42:30 INFO  Hooks:44 - Navigated to homepage
+2025-09-01 11:42:30 INFO  HondaBikesSteps:32 - Verifying home page
+2025-09-01 11:42:30 INFO  HondaBikesSteps:40 - Clicking on 'New Bikes' section
+2025-09-01 11:42:30 INFO  HondaBikesSteps:34 - Verified Home Page Successfully
+2025-09-01 11:42:30 INFO  HondaBikesSteps:40 - Clicking on 'New Bikes' section
+2025-09-01 11:42:32 INFO  HondaBikesSteps:46 - Clicking on 'Upcoming Bikes' section
+2025-09-01 11:42:33 INFO  HondaBikesSteps:52 - Clicking on 'All Upcoming Bikes'
+2025-09-01 11:42:35 INFO  HondaBikesSteps:46 - Clicking on 'Upcoming Bikes' section
+2025-09-01 11:42:35 INFO  HondaBikesSteps:52 - Clicking on 'All Upcoming Bikes'
+2025-09-01 11:42:38 INFO  HondaBikesSteps:58 - Clicking on 'Honda' bikes filter
+2025-09-01 11:42:39 INFO  HondaBikesSteps:64 - Displaying bikes priced under ₹400000
+2025-09-01 11:42:40 INFO  HondaBikesSteps:58 - Clicking on 'Honda' bikes filter
+2025-09-01 11:42:41 INFO  HondaBikesSteps:64 - Displaying bikes priced under ₹400000
+2025-09-01 11:42:42 INFO  HondaBikesSteps:68 - Excel Entry: Honda Activa 7G | Rs. 79,000 | Expected Launch : Oct 2025
+2025-09-01 11:42:44 INFO  HondaBikesSteps:68 - Excel Entry: Honda Activa 7G | Rs. 79,000 | Expected Launch : Oct 2025
+2025-09-01 11:42:45 INFO  Hooks:76 - Written scenario result to Excel: Find and display upcoming Honda bikes under 4 Lakh - PASSED - Honda Activa 7G,Rs. 79,000,Expected Launch : Oct 2025
+2025-09-01 11:42:45 INFO  Hooks:76 - Written scenario result to Excel: Find and display upcoming Honda bikes under 4 Lakh - PASSED - Honda Activa 7G,Rs. 79,000,Expected Launch : Oct 2025
+2025-09-01 11:42:45 INFO  Hooks:77 - Quitting browser session
+2025-09-01 11:42:45 INFO  Hooks:77 - Quitting browser session
+2025-09-01 11:42:45 INFO  DriverFactory:44 - Quitting browser session
+2025-09-01 11:42:45 INFO  DriverFactory:44 - Quitting browser session
+2025-09-01 11:42:51 INFO  Hooks:38 - Setting up driver for browser: edge in thread: 36
+2025-09-01 11:42:51 INFO  DriverFactory:17 - Initializing browser: edge
+2025-09-01 11:42:54 INFO  DriverFactory:28 - Edge browser launched successfully
+2025-09-01 11:42:55 INFO  Hooks:38 - Setting up driver for browser: chrome in thread: 35
+2025-09-01 11:42:55 INFO  DriverFactory:17 - Initializing browser: chrome
+2025-09-01 11:42:55 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-09-01 11:42:55 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2401211\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-09-01 11:42:59 INFO  DriverFactory:22 - Chrome browser launched successfully
+2025-09-01 11:43:00 INFO  Hooks:44 - Navigated to homepage
+2025-09-01 11:43:00 INFO  LoginSteps:27 - Navigating to ZigWheels website
+2025-09-01 11:43:00 INFO  LoginSteps:30 - LoginPage object initialized
+2025-09-01 11:43:00 INFO  LoginSteps:35 - Clicking on Login button
+2025-09-01 11:43:02 INFO  LoginSteps:41 - Selecting 'Login with Google'
+2025-09-01 11:43:05 INFO  Hooks:44 - Navigated to homepage
+2025-09-01 11:43:05 INFO  LoginSteps:27 - Navigating to ZigWheels website
+2025-09-01 11:43:05 INFO  LoginSteps:30 - LoginPage object initialized
+2025-09-01 11:43:05 INFO  LoginSteps:35 - Clicking on Login button
+2025-09-01 11:43:06 INFO  LoginSteps:48 - Entering email: test@gmail.com
+2025-09-01 11:43:06 INFO  LoginSteps:41 - Selecting 'Login with Google'
+2025-09-01 11:43:10 INFO  LoginSteps:55 - Clicking on Next button
+2025-09-01 11:43:10 INFO  LoginSteps:48 - Entering email: test@gmail.com
+2025-09-01 11:43:14 INFO  LoginSteps:55 - Clicking on Next button
+2025-09-01 11:43:14 INFO  LoginSteps:62 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-09-01 11:43:14 INFO  Hooks:76 - Written scenario result to Excel: Attempting login with an invalid email - PASSED - This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-09-01 11:43:14 INFO  Hooks:77 - Quitting browser session
+2025-09-01 11:43:14 INFO  DriverFactory:44 - Quitting browser session
+2025-09-01 11:43:18 INFO  LoginSteps:62 - Error Message displayed: This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-09-01 11:43:18 INFO  Hooks:76 - Written scenario result to Excel: Attempting login with an invalid email - PASSED - This browser or app may not be secure. Learn more
+Try using a different browser. If you’re already using a supported browser, you can try again to sign in.
+2025-09-01 11:43:18 INFO  Hooks:77 - Quitting browser session
+2025-09-01 11:43:18 INFO  DriverFactory:44 - Quitting browser session
+2025-09-01 11:43:21 INFO  Hooks:38 - Setting up driver for browser: edge in thread: 36
+2025-09-01 11:43:21 INFO  DriverFactory:17 - Initializing browser: edge
+2025-09-01 11:43:25 INFO  DriverFactory:28 - Edge browser launched successfully
+2025-09-01 11:43:28 INFO  Hooks:38 - Setting up driver for browser: chrome in thread: 35
+2025-09-01 11:43:28 INFO  DriverFactory:17 - Initializing browser: chrome
+2025-09-01 11:43:28 INFO  WebDriverManager:1219 - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-09-01 11:43:28 INFO  WebDriverManager:1281 - Exporting webdriver.chrome.driver as C:\Users\2401211\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-09-01 11:43:29 INFO  Hooks:44 - Navigated to homepage
+2025-09-01 11:43:29 INFO  UsedCarsSteps:31 - Navigating to ZigWheels homepage
+2025-09-01 11:43:29 INFO  UsedCarsSteps:34 - UsedCarsPage object initialized
+2025-09-01 11:43:29 INFO  UsedCarsSteps:39 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-09-01 11:43:32 INFO  DriverFactory:22 - Chrome browser launched successfully
+2025-09-01 11:43:34 INFO  UsedCarsSteps:49 - Location matches config: Chennai
+2025-09-01 11:43:35 INFO  UsedCarsSteps:57 - Retrieving popular used car models for: Chennai
+2025-09-01 11:43:37 INFO  UsedCarsSteps:59 - Popular Used Car Models in Chennai:
+2025-09-01 11:43:37 INFO  Hooks:76 - Written scenario result to Excel: Find used cars in Chennai - PASSED - Hyundai Venue Hyundai Venue S 2023-2025
+Honda City 2014-2015 Honda City E
+Tata Tigor Tata Tigor XZ Plus BSVI
+Hyundai i20 Active Hyundai i20 Active 1.2 SX
+Tata Nexon 2020-2023 Tata Nexon XZA Plus Kaziranga Edition AMT
+Volkswagen Virtus Volkswagen Virtus GT Plus DSG
+Maruti SX4 2007-2012 Maruti SX4 Zxi BSIII
+Toyota Innova Toyota Innova 2.5 VX (Diesel) 7 Seater
+Renault KWID Renault KWID 1.0 RXT AMT Opt
+Audi A3 2014-2017 Audi A3 35 TDI Premium
+Maruti Dzire 2017-2020 Maruti Swift Dzire AMT VDI
+Nissan Micra 2012-2017 Nissan Micra XL
+Hyundai Venue Hyundai Venue S 2023-2025
+Honda City 2014-2015 Honda City E
+Tata Tigor Tata Tigor XZ Plus BSVI
+Hyundai i20 Active Hyundai i20 Active 1.2 SX
+Tata Nexon 2020-2023 Tata Nexon XZA Plus Kaziranga Edition AMT
+Volkswagen Virtus Volkswagen Virtus GT Plus DSG
+Maruti SX4 2007-2012 Maruti SX4 Zxi BSIII
+Toyota Innova Toyota Innova 2.5 VX (Diesel) 7 Seater
+Renault KWID Renault KWID 1.0 RXT AMT Opt
+Audi A3 2014-2017 Audi A3 35 TDI Premium
+Maruti Dzire 2017-2020 Maruti Swift Dzire AMT VDI
+Nissan Micra 2012-2017 Nissan Micra XL
+2025-09-01 11:43:37 INFO  Hooks:77 - Quitting browser session
+2025-09-01 11:43:37 INFO  DriverFactory:44 - Quitting browser session
+2025-09-01 11:43:38 INFO  Hooks:44 - Navigated to homepage
+2025-09-01 11:43:38 INFO  UsedCarsSteps:31 - Navigating to ZigWheels homepage
+2025-09-01 11:43:38 INFO  UsedCarsSteps:34 - UsedCarsPage object initialized
+2025-09-01 11:43:38 INFO  UsedCarsSteps:39 - Hovering over menu: MORE and clicking on link: Used Cars
+2025-09-01 11:43:42 INFO  UsedCarsSteps:49 - Location matches config: Chennai
+2025-09-01 11:43:43 INFO  UsedCarsSteps:57 - Retrieving popular used car models for: Chennai
+2025-09-01 11:43:44 INFO  UsedCarsSteps:59 - Popular Used Car Models in Chennai:
+2025-09-01 11:43:44 INFO  Hooks:76 - Written scenario result to Excel: Find used cars in Chennai - PASSED - Hyundai Venue Hyundai Venue S 2023-2025
+Honda City 2014-2015 Honda City E
+Tata Tigor Tata Tigor XZ Plus BSVI
+Hyundai i20 Active Hyundai i20 Active 1.2 SX
+Tata Nexon 2020-2023 Tata Nexon XZA Plus Kaziranga Edition AMT
+Volkswagen Virtus Volkswagen Virtus GT Plus DSG
+Maruti SX4 2007-2012 Maruti SX4 Zxi BSIII
+Toyota Innova Toyota Innova 2.5 VX (Diesel) 7 Seater
+Renault KWID Renault KWID 1.0 RXT AMT Opt
+Audi A3 2014-2017 Audi A3 35 TDI Premium
+Maruti Dzire 2017-2020 Maruti Swift Dzire AMT VDI
+Nissan Micra 2012-2017 Nissan Micra XL
+Hyundai Venue Hyundai Venue S 2023-2025
+Honda City 2014-2015 Honda City E
+Tata Tigor Tata Tigor XZ Plus BSVI
+Hyundai i20 Active Hyundai i20 Active 1.2 SX
+Tata Nexon 2020-2023 Tata Nexon XZA Plus Kaziranga Edition AMT
+Volkswagen Virtus Volkswagen Virtus GT Plus DSG
+Maruti SX4 2007-2012 Maruti SX4 Zxi BSIII
+Toyota Innova Toyota Innova 2.5 VX (Diesel) 7 Seater
+Renault KWID Renault KWID 1.0 RXT AMT Opt
+Audi A3 2014-2017 Audi A3 35 TDI Premium
+Maruti Dzire 2017-2020 Maruti Swift Dzire AMT VDI
+Nissan Micra 2012-2017 Nissan Micra XL
+2025-09-01 11:43:44 INFO  Hooks:77 - Quitting browser session
+2025-09-01 11:43:44 INFO  DriverFactory:44 - Quitting browser session

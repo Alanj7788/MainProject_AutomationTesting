@@ -2,94 +2,16 @@
 <testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-01T11:26:42 IST" name="Parallel Suite" finished-at="2025-09-01T11:28:14 IST" duration-ms="92607">
+  <suite started-at="2025-09-01T11:42:14 IST" name="Parallel Suite" finished-at="2025-09-01T11:43:49 IST" duration-ms="95170">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@652a7737]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@269f4bad]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-09-01T11:26:42 IST" name="Chrome Test" finished-at="2025-09-01T11:28:14 IST" duration-ms="92430">
+    <test started-at="2025-09-01T11:42:14 IST" name="Edge Test" finished-at="2025-09-01T11:43:44 IST" duration-ms="90353">
       <class name="testRunner.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:26:42 IST" name="setUpClass" finished-at="2025-09-01T11:26:43 IST" duration-ms="1300" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@89c10b7]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUpClass -->
-        <test-method is-config="true" signature="setBrowser(java.lang.String)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:26:43 IST" name="setBrowser" finished-at="2025-09-01T11:26:43 IST" duration-ms="2" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setBrowser -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:26:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:27:19 IST" duration-ms="36089" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Find and display upcoming Honda bikes under 4 Lakh"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Display Upcoming Honda Bikes Under 4 Lakh"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:27:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:27:49 IST" duration-ms="29538" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Attempting login with an invalid email"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["User Login via Google"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:27:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:28:14 IST" duration-ms="24936" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Find used cars in Chennai"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["For Used cars in Chennai, extract all the popular models in a List"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:28:14 IST" name="tearDownClass" finished-at="2025-09-01T11:28:14 IST" duration-ms="494" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDownClass -->
-      </class> <!-- testRunner.TestRunner -->
-    </test> <!-- Chrome Test -->
-    <test started-at="2025-09-01T11:26:42 IST" name="Edge Test" finished-at="2025-09-01T11:28:14 IST" duration-ms="92607">
-      <class name="testRunner.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:26:42 IST" name="setUpClass" finished-at="2025-09-01T11:26:43 IST" duration-ms="1299" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:42:14 IST" name="setUpClass" finished-at="2025-09-01T11:42:16 IST" duration-ms="1827" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -100,7 +22,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method is-config="true" signature="setBrowser(java.lang.String)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:26:43 IST" name="setBrowser" finished-at="2025-09-01T11:26:43 IST" duration-ms="3" status="PASS">
+        <test-method is-config="true" signature="setBrowser(java.lang.String)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:42:16 IST" name="setBrowser" finished-at="2025-09-01T11:42:16 IST" duration-ms="5" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -111,7 +33,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setBrowser -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:26:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:27:16 IST" duration-ms="33088" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:42:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:42:51 IST" duration-ms="34946" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -127,7 +49,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:27:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:27:48 IST" duration-ms="32265" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:42:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:43:21 IST" duration-ms="29987" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -143,7 +65,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:27:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:28:14 IST" duration-ms="25656" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:43:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:43:43 IST" duration-ms="22179" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -159,11 +81,89 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:28:14 IST" name="tearDownClass" finished-at="2025-09-01T11:28:14 IST" duration-ms="224" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@269f4bad]" started-at="2025-09-01T11:43:43 IST" name="tearDownClass" finished-at="2025-09-01T11:43:44 IST" duration-ms="1278" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
       </class> <!-- testRunner.TestRunner -->
     </test> <!-- Edge Test -->
+    <test started-at="2025-09-01T11:42:14 IST" name="Chrome Test" finished-at="2025-09-01T11:43:49 IST" duration-ms="95170">
+      <class name="testRunner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:42:14 IST" name="setUpClass" finished-at="2025-09-01T11:42:16 IST" duration-ms="1828" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@89c10b7]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method is-config="true" signature="setBrowser(java.lang.String)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:42:16 IST" name="setBrowser" finished-at="2025-09-01T11:42:16 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBrowser -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:42:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:42:55 IST" duration-ms="39382" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Find and display upcoming Honda bikes under 4 Lakh"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Display Upcoming Honda Bikes Under 4 Lakh"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:42:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:43:28 IST" duration-ms="32746" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Attempting login with an invalid email"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["User Login via Google"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:43:28 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-01T11:43:49 IST" duration-ms="21008" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Find used cars in Chennai"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["For Used cars in Chennai, extract all the popular models in a List"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@652a7737]" started-at="2025-09-01T11:43:49 IST" name="tearDownClass" finished-at="2025-09-01T11:43:49 IST" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testRunner.TestRunner -->
+    </test> <!-- Chrome Test -->
   </suite> <!-- Parallel Suite -->
 </testng-results>

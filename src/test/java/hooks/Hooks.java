@@ -46,8 +46,10 @@ public class Hooks {
 
     @After
     public void teardown(Scenario scenario) {
+    	
         String browser = TestRunner.getBrowserName();
         String scenarioName = scenario.getName();
+       
         String scenarioStatus = scenario.getStatus().toString();
         String sheet = sheetName.get();
 
